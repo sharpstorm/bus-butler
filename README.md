@@ -12,9 +12,38 @@ This firmware is specifically for the capacitive touch panel variant. It targets
 > [!CAUTION]
 > There are no stability guarantees in this firmware, use at your own risk.
 
-# Demo Deployment
+# Screens
 
-![Demo Screen](readme-assets/screen.jpg "Demo Screen")
+<p align="center">
+  <img src="readme-assets/screens/home.png" alt="Home screen with clock, weather and bus arrivals" width="480">
+</p>
+
+The images below are mock renders with sample data, not photos of a device.
+
+## Pages
+
+| | |
+| :---: | :---: |
+| <img src="readme-assets/screens/weather.png" alt="Weather" width="400"><br>Weather | <img src="readme-assets/screens/mrt.png" alt="MRT, normal service" width="400"><br>MRT, normal service |
+| <img src="readme-assets/screens/mrt-disrupted.png" alt="MRT, disruption" width="400"><br>MRT, disruption | <img src="readme-assets/screens/status.png" alt="Status" width="400"><br>Status |
+
+## Home variations and overlays
+
+| | |
+| :---: | :---: |
+| <img src="readme-assets/screens/home-mrt-alert.png" alt="MRT disruption banner" width="400"><br>MRT disruption banner | <img src="readme-assets/screens/home-night.png" alt="Night colours" width="400"><br>Night colours |
+| <img src="readme-assets/screens/controls.png" alt="Controls panel" width="400"><br>Controls panel | <img src="readme-assets/screens/stop-qr.png" alt="Bus stop QR code" width="400"><br>Bus stop QR code |
+
+## Notifications
+
+| | |
+| :---: | :---: |
+| <img src="readme-assets/screens/notify-doorbell.png" alt="Full screen with a picture" width="400"><br>Full screen with a picture | <img src="readme-assets/screens/notify-card.png" alt="Full screen with buttons" width="400"><br>Full screen with buttons |
+| <img src="readme-assets/screens/notify-toast.png" alt="Toast" width="400"><br>Toast | <img src="readme-assets/screens/home-banner.png" alt="Banner on Home" width="400"><br>Banner on Home |
+
+## First-time setup
+
+<img src="readme-assets/screens/setup.png" alt="Setup screen showing the hotspot name and password" width="400">
 
 # External Dependencies
 
@@ -32,6 +61,7 @@ This firmware is specifically for the capacitive touch panel variant. It targets
 | Home, bus list | Swipe up / down | Next / previous page of services |
 | Home, bus list | Tap | Full-screen QR for the stop on bus.gov.sg |
 | Home, clock and weather | Tap | Open the Weather page |
+| Home, gear icon | Tap | Open Controls |
 | Home, MRT banner | Tap | Open the MRT page (the banner only appears during disruptions) |
 | Home, pushed banner | Tap | Open its full text and buttons (see Notifications) |
 | Toast | Tap or swipe | Dismiss it |
